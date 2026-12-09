@@ -1,0 +1,5690 @@
+{
+  "blocks": {
+    "旁白游戏开场": {
+      "who": "旁白",
+      "type": "全屏",
+      "lines": [
+        [
+          "嘿，别愣着了，开心点。",
+          "Hey, don't just stand there. Cheer up!"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "[背景：街角]",
+          ""
+        ],
+        [
+          "能抽中OEL的福利岗位，这可是人人羡慕的好事。",
+          "Getting picked for an OEL relief job is the sort of luck everyone envies."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "“极少体力劳动，没有生命危险”",
+          "“Minimal physical labor. No risk to life.”"
+        ],
+        [
+          "何况那是OEL。在这个小地方，没有比OEL更大、更可靠的工作单位了。",
+          "And this is OEL. Around here, there isn't a bigger or more reliable employer."
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "……",
+          "…"
+        ],
+        [
+          "这样吗……",
+          "You think so…"
+        ],
+        [
+          "[两个都接：旁白导入]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿，别愣着了，开心点。",
+            "Hey, don't just stand there. Cheer up!"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "能抽中OEL的福利岗位，这可是人人羡慕的好事。",
+            "Getting picked for an OEL relief job is the sort of luck everyone envies."
+          ],
+          "pose": "",
+          "bg": "street",
+          "hide": false
+        },
+        {
+          "text": [
+            "“极少体力劳动，没有生命危险”\n何况那是OEL。在这个小地方，没有比OEL更大、更可靠的工作单位了。",
+            "“Minimal physical labor. No risk to life.”\nAnd this is OEL. Around here, there isn't a bigger or more reliable employer."
+          ],
+          "pose": "",
+          "bg": "street",
+          "hide": false
+        }
+      ],
+      "options": [
+        [
+          "……",
+          "…"
+        ],
+        [
+          "这样吗……",
+          "You think so…"
+        ]
+      ],
+      "replies": []
+    },
+    "旁白导入": {
+      "who": "旁白",
+      "type": "全屏",
+      "lines": [
+        [
+          "好了，比起愣在路中间……",
+          "Anyway, you could keep standing in the road…"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "再不到岗，你就要迟到了。",
+          "But if you don't get moving, you'll be late."
+        ],
+        [
+          "上班第一天就迟到，你确定吗？",
+          "Late on your first day. Is that what you want?"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "快点快点，跑起来！",
+          "Come on, run!"
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "谢谢你",
+          "Thank you."
+        ],
+        [
+          "……你是谁？",
+          "…Who are you?"
+        ],
+        [
+          "[两个都接：初遇Efy1]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好了，比起愣在路中间……",
+            "Anyway, you could keep standing in the road…"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "再不到岗，你就要迟到了。\n上班第一天就迟到，你确定吗？",
+            "But if you don't get moving, you'll be late.\nLate on your first day. Is that what you want?"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "快点快点，跑起来！",
+            "Come on, run!"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [
+        [
+          "谢谢你",
+          "Thank you."
+        ],
+        [
+          "……你是谁？",
+          "…Who are you?"
+        ]
+      ],
+      "replies": []
+    },
+    "初遇Efy1": {
+      "who": "？？？",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：街角晃动两下后静止]",
+          ""
+        ],
+        [
+          "[Efy出现]",
+          ""
+        ],
+        [
+          "[动作：伸手注视]",
+          ""
+        ],
+        [
+          "慢一点，孩子。",
+          "Slow down, kid."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "虽然这地方路上没有运输机和信使，不用担心被撞飞。",
+          "There aren't any transports or couriers on these roads, so you probably won't get run over."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "[动作：伸手闭眼]",
+          ""
+        ],
+        [
+          "但跑成这样对你们的接件可不太好。",
+          "But running like that can't be good for your mods."
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "运输机和信使？那是什么？",
+          "What are transports and couriers?"
+        ],
+        [
+          "[动作：伸手注视]",
+          ""
+        ],
+        [
+          "你不知道？",
+          "You don't know?"
+        ],
+        [
+          "这些都是……算了，你会有机会见到的。",
+          "They're… never mind. You'll see for yourself."
+        ],
+        [
+          "我健康着呢。",
+          "I'm in perfectly good health."
+        ],
+        [
+          "[动作：站立注视]",
+          ""
+        ],
+        [
+          "好吧，好吧，",
+          "All right, all right."
+        ],
+        [
+          "我只是对你们的质检水平抱有一些合理的怀疑。",
+          "I just have some reasonable doubts about what passes for quality control here."
+        ],
+        [
+          "[两个都接：初遇Efy2]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "慢一点，孩子。",
+            "Slow down, kid."
+          ],
+          "pose": "伸手注视",
+          "bg": "street",
+          "hide": false
+        },
+        {
+          "text": [
+            "虽然这地方路上没有运输机和信使，不用担心被撞飞。",
+            "There aren't any transports or couriers on these roads, so you probably won't get run over."
+          ],
+          "pose": "伸手注视",
+          "bg": "street",
+          "hide": false
+        },
+        {
+          "text": [
+            "但跑成这样对你们的接件可不太好。",
+            "But running like that can't be good for your mods."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "street",
+          "hide": false
+        }
+      ],
+      "options": [
+        [
+          "运输机和信使？那是什么？",
+          "What are transports and couriers?"
+        ],
+        [
+          "我健康着呢。",
+          "I'm in perfectly good health."
+        ]
+      ],
+      "replies": [
+        {
+          "text": [
+            "你不知道？\n这些都是……算了，你会有机会见到的。",
+            "You don't know?\nThey're… never mind. You'll see for yourself."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "好吧，好吧，\n我只是对你们的质检水平抱有一些合理的怀疑。",
+            "All right, all right.\nI just have some reasonable doubts about what passes for quality control here."
+          ],
+          "pose": "站立注视",
+          "bg": "",
+          "hide": false
+        }
+      ]
+    },
+    "初遇Efy2": {
+      "who": "？？？",
+      "type": "全屏",
+      "lines": [
+        [
+          "哦，我是不是忘了自我介绍？",
+          "Oh, did I forget to introduce myself?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦，我是不是忘了自我介绍？",
+            "Oh, did I forget to introduce myself?"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "初遇Efy3": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "我是Efy，OEL民生部的项目主管……之一。",
+          "I'm Efy, one of the project supervisors in OEL's Civil Welfare Division."
+        ],
+        [
+          "想必你就是抽中福利岗位的幸运儿吧？",
+          "You must be the lucky one who drew the relief job."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "我是Efy，OEL民生部的项目主管……之一。\n想必你就是抽中福利岗位的幸运儿吧？",
+            "I'm Efy, one of the project supervisors in OEL's Civil Welfare Division.\nYou must be the lucky one who drew the relief job."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "初遇Efy4": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "别着急，孩子。我的工作内容包括了对你的入职培训。",
+          "Easy, kid. Part of my job is to train you."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "或者人们会怎么称呼它？哦，“我为你而来”！",
+          "Or as they say… oh, “I'm here for you!”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "[动作：张嘴]",
+          ""
+        ],
+        [
+          "首先，我想你一定听说过我们的幸运转盘项目——",
+          "First, I'm sure you've heard of our Lucky Spin initiative…"
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "并没有。",
+          "I haven't."
+        ],
+        [
+          "这又是什么？",
+          "What's that supposed to be?"
+        ],
+        [
+          "[两个都接：初遇Efy5]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "别着急，孩子。我的工作内容包括了对你的入职培训。",
+            "Easy, kid. Part of my job is to train you."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "或者人们会怎么称呼它？哦，“我为你而来”！",
+            "Or as they say… oh, “I'm here for you!”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "首先，我想你一定听说过我们的幸运转盘项目——",
+            "First, I'm sure you've heard of our Lucky Spin initiative…"
+          ],
+          "pose": "张嘴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [
+        [
+          "并没有。",
+          "I haven't."
+        ],
+        [
+          "这又是什么？",
+          "What's that supposed to be?"
+        ]
+      ],
+      "replies": []
+    },
+    "初遇Efy5": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[动作：伸手注视]",
+          ""
+        ],
+        [
+          "呃，好吧。",
+          "Oh. Well, then."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "那么我先介绍一下……",
+          "Let me explain…"
+        ],
+        [
+          "幸运转盘是Oel公司的福利工程，我们民生部主推的最新惠民项目。",
+          "Lucky Spin is OEL's newest community welfare initiative, run by our Civil Welfare Division."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "花费10币转动一次转盘，能够获得最高价值1000临币的丰富物资。",
+          "One spin costs 10 credits, and you can win supplies worth up to 1,000 credits."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "当然，资金来自专项基金，部分奖品也是内部采购。",
+          "Of course, a special fund pays for it, and we source some prizes internally."
+        ],
+        [
+          "最终大奖更是……这个之后再告诉你。",
+          "As for the jackpot… I'll tell you about that later."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "总之，没有你想象的那么烧钱。",
+          "All in all, it costs less than you'd think."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "不过一定的成本和预期管理还是有必要的，对吧？",
+          "Still, somebody has to manage costs and expectations, don't they?"
+        ],
+        [
+          "[动作：张嘴]",
+          ""
+        ],
+        [
+          "幸好我们有你——这样的员工！",
+          "Luckily, we have an employee like you!"
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "（自说自话地激动起来了……）",
+          "(He's getting awfully excited about this.)"
+        ],
+        [
+          "我的工作和转盘有关吗？",
+          "Does my job have something to do with the wheel?"
+        ],
+        [
+          "[两个都接：初遇Efy6]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "呃，好吧。",
+            "Oh. Well, then."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "那么我先介绍一下……\n幸运转盘是Oel公司的福利工程，我们民生部主推的最新惠民项目。",
+            "Let me explain…\nLucky Spin is OEL's newest community welfare initiative, run by our Civil Welfare Division."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "花费10币转动一次转盘，能够获得最高价值1000临币的丰富物资。",
+            "One spin costs 10 credits, and you can win supplies worth up to 1,000 credits."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "当然，资金来自专项基金，部分奖品也是内部采购。\n最终大奖更是……这个之后再告诉你。",
+            "Of course, a special fund pays for it, and we source some prizes internally.\nAs for the jackpot… I'll tell you about that later."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "总之，没有你想象的那么烧钱。",
+            "All in all, it costs less than you'd think."
+          ],
+          "pose": "伸手注视",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "不过一定的成本和预期管理还是有必要的，对吧？\n幸好我们有你——这样的员工！",
+            "Still, somebody has to manage costs and expectations, don't they?\nLuckily, we have an employee like you!"
+          ],
+          "pose": "张嘴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [
+        [
+          "（自说自话地激动起来了……）",
+          "(He's getting awfully excited about this.)"
+        ],
+        [
+          "我的工作和转盘有关吗？",
+          "Does my job have something to do with the wheel?"
+        ]
+      ],
+      "replies": []
+    },
+    "初遇Efy6": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "毕竟我们项目的初衷——在为各位提供福利之外，",
+          "After all, besides helping the public, the project is meant to…"
+        ],
+        [
+          "还是给OEL公司做宣传嘛！",
+          "Give OEL some publicity!"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "那纯随机的转盘结果就不太合适了。",
+          "So a purely random wheel wouldn't quite work."
+        ],
+        [
+          "如果每个人都只能转到“谢谢参与”，",
+          "If everyone got “No Prize,”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "转盘开张的第二天就要倒闭了。",
+          "we'd be out of business the day after we opened."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "这可不是我们想要的。",
+          "We wouldn't want that."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "所以避免这种情况的出现，",
+          "So to prevent that from happening,"
+        ],
+        [
+          "同时也给社会提供一些工作岗位，",
+          "and to create a few jobs along the way,"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "我们设立了“机会专员”，",
+          "we created the position of “Chance Officer.”"
+        ],
+        [
+          "也就是你的工作。",
+          "That's your job."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "你要做的就是，为转盘提供合理的结果。",
+          "Your job is to give the wheel reasonable results."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "来吧，从侧门进去。我告诉你怎么操作。",
+          "Come on in through the side door. I'll show you the controls."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "毕竟我们项目的初衷——在为各位提供福利之外，\n还是给OEL公司做宣传嘛！",
+            "After all, besides helping the public, the project is meant to…\nGive OEL some publicity!"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "那纯随机的转盘结果就不太合适了。\n如果每个人都只能转到“谢谢参与”，",
+            "So a purely random wheel wouldn't quite work.\nIf everyone got “No Prize,”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "转盘开张的第二天就要倒闭了。",
+            "we'd be out of business the day after we opened."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "这可不是我们想要的。",
+            "We wouldn't want that."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "所以避免这种情况的出现，\n同时也给社会提供一些工作岗位，",
+            "So to prevent that from happening,\nand to create a few jobs along the way,"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "我们设立了“机会专员”，\n也就是你的工作。",
+            "we created the position of “Chance Officer.”\nThat's your job."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "你要做的就是，为转盘提供合理的结果。",
+            "Your job is to give the wheel reasonable results."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "来吧，从侧门进去。我告诉你怎么操作。",
+            "Come on in through the side door. I'll show you the controls."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "操作指导": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。一个全屏的展示后对话框出现]",
+          ""
+        ],
+        [
+          "这里就是你的操作间，在转盘后面。",
+          "Here's your booth. You're behind the wheel."
+        ],
+        [
+          "[立绘隐藏]",
+          ""
+        ],
+        [
+          "正中间就是我们的转盘，上面会展示八个扇区，对应不同的奖品。",
+          "The wheel in the center has eight sectors, each with a different prize."
+        ],
+        [
+          "拉动拉杆后转盘会启动。当它停下时，箭头对准的扇区就是这次转盘的结果。",
+          "The customer pulls the lever to spin. Once it stops, the arrow points to the result."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "右边是你的操作台，按动左右箭头会决定当次转盘的结果。",
+          "Your controls are on the right. Use the arrows to select the result for this spin."
+        ],
+        [
+          "你的选择会显示在上方。",
+          "Your selection is shown above."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "注意，在收取10币的启动费用后，你只有最多10秒的时间操作。",
+          "Once you collect the 10-credit fee, you have at most 10 seconds to confirm a prize."
+        ],
+        [
+          "我们会告诉客人这是机器准备的时间。",
+          "We tell customers the machine is getting ready."
+        ],
+        [
+          "[选项]",
+          ""
+        ],
+        [
+          "要是我来不及选呢？",
+          "What if I run out of time?"
+        ],
+        [
+          "[接：Efy 解释倒计时]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "这里就是你的操作间，在转盘后面。",
+            "Here's your booth. You're behind the wheel."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "正中间就是我们的转盘，上面会展示八个扇区，对应不同的奖品。\n拉动拉杆后转盘会启动。当它停下时，箭头对准的扇区就是这次转盘的结果。",
+            "The wheel in the center has eight sectors, each with a different prize.\nThe customer pulls the lever to spin. Once it stops, the arrow points to the result."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": true
+        },
+        {
+          "text": [
+            "右边是你的操作台，按动左右箭头会决定当次转盘的结果。\n你的选择会显示在上方。",
+            "Your controls are on the right. Use the arrows to select the result for this spin.\nYour selection is shown above."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": true
+        },
+        {
+          "text": [
+            "注意，在收取10币的启动费用后，你只有最多10秒的时间操作。\n我们会告诉客人这是机器准备的时间。",
+            "Once you collect the 10-credit fee, you have at most 10 seconds to confirm a prize.\nWe tell customers the machine is getting ready."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": true
+        }
+      ],
+      "options": [
+        [
+          "要是我来不及选呢？",
+          "What if I run out of time?"
+        ]
+      ],
+      "replies": []
+    },
+    "Efy 解释倒计时": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[Efy立绘出现。动作：伸手闭眼]",
+          ""
+        ],
+        [
+          "10 秒内没确认，机器就会把结果固定为「谢谢参与」。",
+          "If you don't confirm within 10 seconds, the machine locks in “No Prize.”"
+        ],
+        [
+          "相信我，你不会想要这样的。",
+          "Trust me, you don't want that."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "[立绘隐藏]",
+          ""
+        ],
+        [
+          "下面是当前的数据，包括收支情况、转盘次数，以及当天的任务。",
+          "Below that are your receipts, prize costs, spin count, and daily targets."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "之前提到过，大部分奖品物资是我们内部采购的。",
+          "As I mentioned, we source most prizes internally."
+        ],
+        [
+          "它们的价格和大众的心理预期会有所不同。",
+          "What they cost us can differ from what people think they're worth."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "真实的利润会自动统计好展示给你。",
+          "The console calculates your actual profit for you."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "左侧是每天客人会光顾的地方。",
+          "Your customers will stand on the left."
+        ],
+        [
+          "注意倾听他们的自言自语。会对你的选择有帮助。",
+          "Listen to what they mutter. It can help you choose."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "根据过往经验和街区活跃数据分析，预计今天会有三名左右的客人。",
+          "Based on past shifts and activity in this district, we expect about three customers today."
+        ],
+        [
+          "你今天的任务是合计至少收取六次启动费用。",
+          "Your task is to collect at least six spin fees."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "今天是第一天。先熟悉一下操作、争取让客人多多体验吧。",
+          "It's your first day. Learn the controls and give people a reason to spin again."
+        ],
+        [
+          "[立绘消失，开始第一天的游戏]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "10 秒内没确认，机器就会把结果固定为「谢谢参与」。\n相信我，你不会想要这样的。",
+            "If you don't confirm within 10 seconds, the machine locks in “No Prize.”\nTrust me, you don't want that."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "下面是当前的数据，包括收支情况、转盘次数，以及当天的任务。",
+            "Below that are your receipts, prize costs, spin count, and daily targets."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        },
+        {
+          "text": [
+            "之前提到过，大部分奖品物资是我们内部采购的。\n它们的价格和大众的心理预期会有所不同。",
+            "As I mentioned, we source most prizes internally.\nWhat they cost us can differ from what people think they're worth."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        },
+        {
+          "text": [
+            "真实的利润会自动统计好展示给你。",
+            "The console calculates your actual profit for you."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        },
+        {
+          "text": [
+            "左侧是每天客人会光顾的地方。\n注意倾听他们的自言自语。会对你的选择有帮助。",
+            "Your customers will stand on the left.\nListen to what they mutter. It can help you choose."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        },
+        {
+          "text": [
+            "根据过往经验和街区活跃数据分析，预计今天会有三名左右的客人。\n你今天的任务是合计至少收取六次启动费用。",
+            "Based on past shifts and activity in this district, we expect about three customers today.\nYour task is to collect at least six spin fees."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        },
+        {
+          "text": [
+            "今天是第一天。先熟悉一下操作、争取让客人多多体验吧。",
+            "It's your first day. Learn the controls and give people a reason to spin again."
+          ],
+          "pose": "伸手闭眼",
+          "bg": "",
+          "hide": true
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "任何时候，玩家首次选择最终大奖": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。]",
+          ""
+        ],
+        [
+          "[动作：通讯]",
+          ""
+        ],
+        [
+          "哦，这不是你目前可以为他们选择的。",
+          "Oh, you can't choose that one for them yet."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦，这不是你目前可以为他们选择的。",
+            "Oh, you can't choose that one for them yet."
+          ],
+          "pose": "通讯",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗入场": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[动作：待机]",
+          ""
+        ],
+        [
+          "这是……转盘？",
+          "Is that… the wheel?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "这是……转盘？",
+            "Is that… the wheel?"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第一次开始转盘": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "会转到什么呢",
+          "I wonder what I'll get."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "会转到什么呢",
+            "I wonder what I'll get."
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗开始转盘": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "会转到什么呢",
+          "I wonder what I'll get."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "会转到什么呢",
+            "I wonder what I'll get."
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第一次，抽到任何东西、决定再转": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "有意思。我再试一次。",
+          "Interesting. I'll try again."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "有意思。我再试一次。",
+            "Interesting. I'll try again."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第二次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哦，今天运气真不错！",
+          "Oh, I'm on a lucky streak!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦，今天运气真不错！",
+            "Oh, I'm on a lucky streak!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第二次，抽到谢谢参与、决定离开": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "算了，剩下的钱我还是留着吧。",
+          "I'd better save what's left."
+        ],
+        [
+          "[狗离开]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "算了，剩下的钱我还是留着吧。",
+            "I'd better save what's left."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第三次，抽到谢谢参与、决定离开": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "算了，剩下的钱我还是留着吧。",
+          "I'd better save what's left."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "算了，剩下的钱我还是留着吧。",
+            "I'd better save what's left."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1狗第三次，抽到谢谢参与之外的任何东西、决定离开": {
+      "who": "狗",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "今天收获不少！可惜钱花完了，改天再来吧。",
+          "Quite a haul! I'm out of money, though. I'll come back another day."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "今天收获不少！可惜钱花完了，改天再来吧。",
+            "Quite a haul! I'm out of money, though. I'll come back another day."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊入场": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[动作：待机]",
+          ""
+        ],
+        [
+          "幸运转盘……早有耳闻，没想到这里也有。",
+          "The Lucky Spin… I've heard about it. Didn't know we had one here."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "幸运转盘……早有耳闻，没想到这里也有。",
+            "The Lucky Spin… I've heard about it. Didn't know we had one here."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊第一次开始转盘": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "10币是可以接受的价格……希望能抽到点东西。",
+          "Ten credits seems fair… hope I get something."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "10币是可以接受的价格……希望能抽到点东西。",
+            "Ten credits seems fair… hope I get something."
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊开始转盘": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "再来一次",
+          "One more."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "再来一次",
+            "One more."
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊第一次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哦，八分之七的概率还是很大嘛。",
+          "Well, seven chances out of eight are pretty good."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦，八分之七的概率还是很大嘛。",
+            "Well, seven chances out of eight are pretty good."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊第一次，抽到谢谢参与、决定离开": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[动作：待机]",
+          ""
+        ],
+        [
+          "哎，八分之一的概率也给我碰上了。",
+          "Of course I got the one-in-eight result."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哎，八分之一的概率也给我碰上了。",
+            "Of course I got the one-in-eight result."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1熊第二次，抽到任何东西、决定离开": {
+      "who": "熊",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "嗯，如果每周都来转几下……",
+          "Hmm, if I came here a few times every week…"
+        ],
+        [
+          "[熊离开]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嗯，如果每周都来转几下……",
+            "Hmm, if I came here a few times every week…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽入场": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "虽然身上的钱只够买点口粮了，但是好想玩……",
+          "I've only got enough for a little food, but I really want to try…"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "虽然身上的钱只够买点口粮了，但是好想玩……",
+            "I've only got enough for a little food, but I really want to try…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次开始转盘": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "命运之神会赐我什么好东西呢",
+          "What will the god of luck give me?"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "命运之神会赐我什么好东西呢",
+            "What will the god of luck give me?"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽开始转盘": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "嘿嘿，命运之神会赐我什么好东西呢",
+          "Heh. What will the god of luck give me?"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿嘿，命运之神会赐我什么好东西呢",
+            "Heh. What will the god of luck give me?"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次，抽出罐头食品或8币现金、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哦哦哦哦哦！有饭吃了，赚大了！",
+          "Oh, yes! I've got food! What a deal!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦哦哦哦哦！有饭吃了，赚大了！",
+            "Oh, yes! I've got food! What a deal!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次，抽出饮用水或基础药品包、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "好吧，总比没有好。",
+          "Well, better than nothing."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好吧，总比没有好。",
+            "Well, better than nothing."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次，抽出电池组、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哇哦，电池组……！这样珍贵的东西，就算是卖掉也能赚几十啊。",
+          "Whoa, batteries! These are so scarce I could sell them for dozens of credits."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哇哦，电池组……！这样珍贵的东西，就算是卖掉也能赚几十啊。",
+            "Whoa, batteries! These are so scarce I could sell them for dozens of credits."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次，抽出Oel印花、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "呃，这是什么？",
+          "Uh, what's this?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "呃，这是什么？",
+            "Uh, what's this?"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第一次，抽出谢谢参与、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "今天，好像不是我的幸运日……",
+          "I guess… today isn't my lucky day."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "今天，好像不是我的幸运日……",
+            "I guess… today isn't my lucky day."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第二次，抽出罐头食品或8币现金、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哦哦哦哦哦！有饭吃了，赚大了！",
+          "Oh, yes! I've got food! What a deal!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦哦哦哦哦！有饭吃了，赚大了！",
+            "Oh, yes! I've got food! What a deal!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第二次，抽出饮用水或基础药品包、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "好吧，总比没有好。",
+          "Well, better than nothing."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好吧，总比没有好。",
+            "Well, better than nothing."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第二次，抽出电池组、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哇哦，电池组……！这样珍贵的东西，就算是卖掉也能赚几十啊。",
+          "Whoa, batteries! These are so scarce I could sell them for dozens of credits."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哇哦，电池组……！这样珍贵的东西，就算是卖掉也能赚几十啊。",
+            "Whoa, batteries! These are so scarce I could sell them for dozens of credits."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第二次，抽出Oel印花、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "呃，这是什么？",
+          "Uh, what's this?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "呃，这是什么？",
+            "Uh, what's this?"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第二次，抽出谢谢参与、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "今天，好像不是我的幸运日……",
+          "I guess… today isn't my lucky day."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "今天，好像不是我的幸运日……",
+            "I guess… today isn't my lucky day."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第三次，抽出罐头食品或8币现金、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "可以了！哈哈，这个转盘和我有缘分。",
+          "That's enough! Ha, this wheel and I were meant to meet."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "可以了！哈哈，这个转盘和我有缘分。",
+            "That's enough! Ha, this wheel and I were meant to meet."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第三次，抽出饮用水或基础药品包、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "切……好吧，总比没有好。",
+          "Tch… well, better than nothing."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "切……好吧，总比没有好。",
+            "Tch… well, better than nothing."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第三次，抽出电池组、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "OEL公司居然拿电池组出来当奖品，真是良心啊。",
+          "OEL is giving away batteries? That's generous of them."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "OEL公司居然拿电池组出来当奖品，真是良心啊。",
+            "OEL is giving away batteries? That's generous of them."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第三次，抽出Oel印花、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "呃……",
+          "Uh…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "呃……",
+            "Uh…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "1食蚁兽第三次，抽出谢谢参与、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "行了，就到这里。",
+          "Okay. That's it."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "行了，就到这里。",
+            "Okay. That's it."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "tv1": {
+      "who": "主持人",
+      "type": "深夜电视",
+      "lines": [
+        [
+          "欢迎您准时收看Rye Rhyme节目，",
+          "Welcome to tonight's Rye Rhyme."
+        ],
+        [
+          "今天要讲述的是故事。",
+          "Tonight, we have a story for you."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "从前，森林里有一位叫布兰卡的仙女。",
+          "Once, a fairy named Blanca lived in the forest."
+        ],
+        [
+          "她有着洁白的翅膀和蔚蓝的王冠。",
+          "She had snow-white wings and an azure crown."
+        ],
+        [
+          "她善良而强大。人们谈到她时，都会赞叹一声",
+          "She was kind and powerful. Whenever people spoke of her, they'd sigh:"
+        ],
+        [
+          "“哦，美丽的布兰卡！”",
+          "“Oh, beautiful Blanca!”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "布兰卡为大家的幸福不断努力。",
+          "Blanca worked tirelessly for everyone's happiness."
+        ],
+        [
+          "布兰卡带着微笑走过一片片绿地。",
+          "Blanca walked smiling through meadow after meadow."
+        ],
+        [
+          "每一天，布兰卡都在实现大家的愿望。",
+          "Every day, Blanca granted everyone's wishes."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "但后来，布兰卡不再那么开心。",
+          "But in time, Blanca was no longer so happy."
+        ],
+        [
+          "“大家的愿望似乎没有穷尽。”",
+          "“Their wishes never seem to end.”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "布兰卡为大家的贪婪不停哀叹。",
+          "Blanca lamented their greed, day after day."
+        ],
+        [
+          "布兰卡挤出微笑走过一片片绿地。",
+          "Blanca forced a smile as she walked through meadow after meadow."
+        ],
+        [
+          "每一天，布兰卡都在实现大家的愿望。",
+          "Every day, Blanca granted everyone's wishes."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "直到这一天，布兰卡遇到了王子。",
+          "Until one day, Blanca met a prince."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "欢迎您准时收看 Rye Rhyme 节目，\n今天要讲述的是故事。",
+            "Welcome to tonight's Rye Rhyme.\nTonight, we have a story for you."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "从前，森林里有一位叫布兰卡的仙女。\n她有着洁白的翅膀和蔚蓝的王冠。",
+            "Once, a fairy named Blanca lived in the forest.\nShe had snow-white wings and an azure crown."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "她善良而强大。人们谈到她时，都会赞叹一声\n“哦，美丽的布兰卡！”",
+            "She was kind and powerful. Whenever people spoke of her, they'd sigh:\n“Oh, beautiful Blanca!”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "布兰卡为大家的幸福不断努力。\n布兰卡带着微笑走过一片片绿地。\n每一天，布兰卡都在实现大家的愿望。",
+            "Blanca worked tirelessly for everyone's happiness.\nBlanca walked smiling through meadow after meadow.\nEvery day, Blanca granted everyone's wishes."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "但后来，布兰卡不再那么开心。\n“大家的愿望似乎没有穷尽。”",
+            "But in time, Blanca was no longer so happy.\n“Their wishes never seem to end.”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "布兰卡为大家的贪婪不停哀叹。\n布兰卡挤出微笑走过一片片绿地。\n每一天，布兰卡都在实现大家的愿望。",
+            "Blanca lamented their greed, day after day.\nBlanca forced a smile as she walked through meadow after meadow.\nEvery day, Blanca granted everyone's wishes."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "直到这一天，布兰卡遇到了王子。",
+            "Until one day, Blanca met a prince."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "s2_乌龟": {
+      "who": "乌龟",
+      "type": "街角",
+      "lines": [
+        [
+          "街角的幸运转盘，你有去尝试过吗？",
+          "Have you tried the Lucky Spin around the corner?"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "奖品其实还挺丰富的哦！",
+          "They have quite a selection of prizes!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "街角的幸运转盘，你有去尝试过吗？",
+            "Have you tried the Lucky Spin around the corner?"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "奖品其实还挺丰富的哦！",
+            "They have quite a selection of prizes!"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "s2_狗": {
+      "who": "狗",
+      "type": "街角",
+      "lines": [
+        [
+          "又失业了，这是这个月第三次了。",
+          "Out of a job again. Third time this month."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "我讨厌这种过了今天没明天的感觉。",
+          "I hate getting through today without knowing about tomorrow."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "如果能去OEL这样的大公司工作……哎，也只能想想了。",
+          "If I could work for a big company like OEL… Well, I can dream."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "又失业了，这是这个月第三次了。",
+            "Out of a job again. Third time this month."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "我讨厌这种过了今天没明天的感觉。",
+            "I hate getting through today without knowing about tomorrow."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "如果能去OEL这样的大公司工作……哎，也只能想想了。",
+            "If I could work for a big company like OEL… Well, I can dream."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "打招呼2": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。一个全屏的展示后对话框出现]",
+          ""
+        ],
+        [
+          "[动作：通讯]",
+          ""
+        ],
+        [
+          "你好啊。",
+          "Hello there."
+        ],
+        [
+          "[如果前一天完成了目标，转到第一天完成目标；否则转到第一天未完成目标]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "你好啊。",
+            "Hello there."
+          ],
+          "pose": "通讯",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第一天完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "我看了你的工作记录，目标达成了。",
+          "I checked your work record. You met the target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "让更多人来体验转盘正是我们本阶段的目标。",
+          "At this stage, we want more people to try the wheel."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "试用期的第一天，干得不错。",
+          "Good work on your first day of probation."
+        ],
+        [
+          "[转到操作指导2]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "我看了你的工作记录，目标达成了。",
+            "I checked your work record. You met the target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "让更多人来体验转盘正是我们本阶段的目标。",
+            "At this stage, we want more people to try the wheel."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "试用期的第一天，干得不错。",
+            "Good work on your first day of probation."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第一天未完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "我看了你的工作记录，没有达成目标。",
+          "I checked your work record. You missed the target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "不过没关系，新人总要有适应的过程，这就是试用期的意义。",
+          "That's all right. New hires need time to adjust. That's what probation is for."
+        ],
+        [
+          "[转到操作指导2]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "我看了你的工作记录，没有达成目标。",
+            "I checked your work record. You missed the target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "不过没关系，新人总要有适应的过程，这就是试用期的意义。",
+            "That's all right. New hires need time to adjust. That's what probation is for."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "操作指导2": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。]",
+          ""
+        ],
+        [
+          "是的，你现在正在试用期。",
+          "Yes, you're on probation."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "明天你会迎来第一次考核。不能完成目标的话，就要暂时告别这份工作了。",
+          "Tomorrow is your first formal evaluation. Miss the target and you'll have to say goodbye to this job for a while."
+        ],
+        [
+          "这也在协议范围之内。",
+          "It's in the agreement."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "当然，这不是你今天需要考虑的事。",
+          "Of course, that's tomorrow's problem."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "先把今天的做好吧。",
+          "Let's do today's work first."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "你应该已经注意到了，操作盘中有一项“亏损上限”。",
+          "You've probably noticed the “Loss Limit” on your console."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "在计入当次的启动费用后，",
+          "Once the current spin fee is in the till,"
+        ],
+        [
+          "如果发出某个奖品会让今天的累计亏损超过 20 临币，那一格就会锁住。",
+          "any sector that would put today's total loss over 20 credits is locked."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "在20币的范围内，你可以正常操作。",
+          "Within that 20-credit limit, you can operate as usual."
+        ],
+        [
+          "或者人们会怎么称呼它？哦，“赔本赚吆喝”！",
+          "Or as they say, “Take a loss to make a name!”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "还有什么，让我想想……",
+          "What else? Let me think…"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "哦对了，OEL印花。",
+          "Oh, right. OEL stamps."
+        ],
+        [
+          "集齐5个可以兑换一次高价值奖品。",
+          "Collect five to redeem a high-value prize."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "之前的宣传没有强调，这是我们的失职。",
+          "We really should have made that clearer in the advertising."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "你看，这个还挺珍贵的。",
+          "You see, they're quite valuable."
+        ],
+        [
+          "从今天开始，每个客人每次最多只能拿到一个。",
+          "Starting today, customers can earn only one per visit."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "让我想想，应该没什么遗漏了。",
+          "I think that covers everything."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "那么，你今天的任务是合计至少收取六次启动费用，",
+          "Today, collect at least six spin fees,"
+        ],
+        [
+          "或净利润不低于0币。",
+          "or finish with a net profit of at least zero credits."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "是的，你现在正在试用期。",
+            "Yes, you're on probation."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "明天你会迎来第一次考核。不能完成目标的话，就要暂时告别这份工作了。\n这也在协议范围之内。",
+            "Tomorrow is your first formal evaluation. Miss the target and you'll have to say goodbye to this job for a while.\nIt's in the agreement."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "当然，这不是你今天需要考虑的事。",
+            "Of course, that's tomorrow's problem."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "先把今天的做好吧。",
+            "Let's do today's work first."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "你应该已经注意到了，操作盘中有一项“亏损上限”。",
+            "You've probably noticed the “Loss Limit” on your console."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "在计入当次的启动费用后，\n如果发出某个奖品会让今天的累计亏损超过 20 临币，那一格就会锁住。",
+            "Once the current spin fee is in the till,\nany sector that would put today's total loss over 20 credits is locked."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "在20币的范围内，你可以正常操作。\n或者人们会怎么称呼它？哦，“赔本赚吆喝”！",
+            "Within that 20-credit limit, you can operate as usual.\nOr as they say, “Take a loss to make a name!”"
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "还有什么，让我想想……",
+            "What else? Let me think…"
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "哦对了，OEL印花。\n集齐5个可以兑换一次高价值奖品。",
+            "Oh, right. OEL stamps.\nCollect five to redeem a high-value prize."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "之前的宣传没有强调，这是我们的失职。",
+            "We really should have made that clearer in the advertising."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "你看，这个还挺珍贵的。\n从今天开始，每个客人每次最多只能拿到一个。",
+            "You see, they're quite valuable.\nStarting today, customers can earn only one per visit."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "让我想想，应该没什么遗漏了。",
+            "I think that covers everything."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "那么，你今天的任务是合计至少收取六次启动费用，\n或净利润不低于0币。",
+            "Today, collect at least six spin fees,\nor finish with a net profit of at least zero credits."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹入场": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "好渴，水在……等等，这不是贩卖机吗？",
+          "I'm so thirsty. Where's the water… Wait, this isn't a vending machine?"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好渴，水在……等等，这不是贩卖机吗？",
+            "I'm so thirsty. Where's the water… Wait, this isn't a vending machine?"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第一次开始转盘": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "总之这里也有瓶装水对吧……",
+          "You've got bottled water here, though, right?"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "总之这里也有瓶装水对吧……",
+            "You've got bottled water here, though, right?"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹开始转盘": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "水~~哦哦，水~~",
+          "Water… oh, water…"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "水~~哦哦，水~~",
+            "Water… oh, water…"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第一次，抽出饮用水、决定再转": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "原来是这么大一份吗！真是幸福的烦恼。",
+          "That's a big bottle! What a lovely problem to have."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "原来是这么大一份吗！真是幸福的烦恼。",
+            "That's a big bottle! What a lovely problem to have."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第一次，抽到饮用水之外的任何东西、决定离开": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "好渴，好渴……我的水，你在哪里……",
+          "So thirsty… Water, where are you?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好渴，好渴……我的水，你在哪里……",
+            "So thirsty… Water, where are you?"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第二次，抽出饮用水、决定再转": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "又是一份！太好了。",
+          "Another one! Wonderful."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "又是一份！太好了。",
+            "Another one! Wonderful."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第二次，抽到饮用水之外的任何东西、决定离开": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "可以了，带着我亲爱的水离开~",
+          "That's enough. I'm taking my precious water home."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "可以了，带着我亲爱的水离开~",
+            "That's enough. I'm taking my precious water home."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2雪豹第三次，抽到任意、决定离开": {
+      "who": "雪豹",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "太好了，带着我亲爱的水水离开~",
+          "Perfect. Home I go with my lovely water."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "太好了，带着我亲爱的水水离开~",
+            "Perfect. Home I go with my lovely water."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘入场": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "哦哦，转盘在这里啊。",
+          "Oh, here's the wheel."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦哦，转盘在这里啊。",
+            "Oh, here's the wheel."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第一次开始转盘": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "好，抓住时机拍一张合影……！",
+          "Okay, time it right. Get a picture with the wheel…!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好，抓住时机拍一张合影……！",
+            "Okay, time it right. Get a picture with the wheel…!"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘开始转盘": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "还挺有意思的，再来一次",
+          "This is rather fun. One more."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "还挺有意思的，再来一次",
+            "This is rather fun. One more."
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第一次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哦哦，原来真的会给东西啊。",
+          "Oh, it actually gives you stuff."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哦哦，原来真的会给东西啊。",
+            "Oh, it actually gives you stuff."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第一次，抽到谢谢参与、决定离开": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "不错的照片。",
+          "Nice photo."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "不错的照片。",
+            "Nice photo."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第二次，抽出8币现金或电池组、决定再转": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "哇哦，意外之喜。",
+          "Whoa. A pleasant surprise."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哇哦，意外之喜。",
+            "Whoa. A pleasant surprise."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第二次，抽到谢谢参与或8币现金或电池组之外的任何东西、决定离开": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "OKOK。",
+          "Okay, okay."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "OKOK。",
+            "Okay, okay."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第二次，抽到谢谢参与、决定离开": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "不错的照片们。",
+          "Nice photos."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "不错的照片们。",
+            "Nice photos."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2貘第三次，抽到任意、决定离开": {
+      "who": "貘",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "满载而归~",
+          "Quite a haul!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "满载而归~",
+            "Quite a haul!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠入场": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "我要满载而归！嘿嘿，但也不能太满，要是拿不动就坏了，嘿嘿。",
+          "I'm leaving with a haul! Heh, just not so much that I can't carry it."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "我要满载而归！嘿嘿，但也不能太满，要是拿不动就坏了，嘿嘿。",
+            "I'm leaving with a haul! Heh, just not so much that I can't carry it."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第一次开始转盘": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "嘿咻！",
+          "Hup!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿咻！",
+            "Hup!"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠开始转盘": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "好玩好玩！",
+          "This is fun!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好玩好玩！",
+            "This is fun!"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "嘿嘿，果然奏效！",
+          "Heh. It worked!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿嘿，果然奏效！",
+            "Heh. It worked!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第一次，抽到谢谢参与、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "切，什么破机子。",
+          "Tch. What a lousy machine."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "切，什么破机子。",
+            "Tch. What a lousy machine."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第一次，抽到饮用水、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "真，真的要拿不动了……",
+          "I really don't think I can carry this…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "真，真的要拿不动了……",
+            "I really don't think I can carry this…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第二次，抽出电池组、决定再转": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "嘿嘿，好东西啊。",
+          "Heh, good stuff."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿嘿，好东西啊。",
+            "Heh, good stuff."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第二次，抽到饮用水、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "真，真的要拿不动了……",
+          "I really don't think I can carry this…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "真，真的要拿不动了……",
+            "I really don't think I can carry this…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "够啦，够啦，嘿嘿。",
+          "That's enough, heh."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "够啦，够啦，嘿嘿。",
+            "That's enough, heh."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第三次，抽到饮用水、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "真，真的要拿不动了……",
+          "I really don't think I can carry this…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "真，真的要拿不动了……",
+            "I really don't think I can carry this…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "2蝙蝠第三次，抽到饮用水之外的任意、决定离开": {
+      "who": "蝙蝠",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "嘿嘿，好怕每天都能转出这种结果啊——不是说怕什么来什么嘛。",
+          "Heh, I'd hate to get results like this every day! Isn't that how you tempt fate?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "嘿嘿，好怕每天都能转出这种结果啊——不是说怕什么来什么嘛。",
+            "Heh, I'd hate to get results like this every day! Isn't that how you tempt fate?"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "tv2": {
+      "who": "主持人",
+      "type": "深夜电视",
+      "lines": [
+        [
+          "欢迎您准时收看Rye Rhyme节目，",
+          "Welcome to tonight's Rye Rhyme."
+        ],
+        [
+          "今天要讲述的还是故事。",
+          "Tonight, our story continues."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "“哦，美丽的布兰卡！”",
+          "“Oh, beautiful Blanca!”"
+        ],
+        [
+          "仙女在水边遇到了王子，",
+          "The fairy met the prince by the water."
+        ],
+        [
+          "他有着漆黑的双手和金黄的王冠。",
+          "He had jet-black hands and a golden crown."
+        ],
+        [
+          "他从微风中张开怀抱，",
+          "He opened his arms in the breeze."
+        ],
+        [
+          "“我是古德菲洛。”他说，“你好，美丽的布兰卡！”",
+          "“I am Goodfellow,” he said. “Hello, beautiful Blanca!”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "布兰卡想知道王子的愿望，",
+          "Blanca wanted to know the prince's wish."
+        ],
+        [
+          "布兰卡想实现王子的愿望。",
+          "Blanca wanted to grant the prince's wish."
+        ],
+        [
+          "但王子摊开漆黑的双手，笑着说：",
+          "But the prince opened his black hands and said with a smile:"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "“我没有愿望。但如果这是你想做的事，”",
+          "“I have no wish. But if this is something you want to do,"
+        ],
+        [
+          "“那么请给我两个苹果吧，布兰卡。”",
+          "then give me two apples, Blanca.”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "实现愿望的布兰卡，回应祈愿的布兰卡，",
+          "Blanca, who granted wishes, who answered prayers,"
+        ],
+        [
+          "她变出的财宝不能回应这个人的愿望，",
+          "could conjure treasures and still find no wish of his to answer."
+        ],
+        [
+          "她召来的仙露不能增加这个人的幸福。",
+          "The nectar she summoned could bring him no greater happiness."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "这一天，布兰卡没能实现大家的愿望。然而——",
+          "That day, Blanca granted no wishes. And yet…"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "仙女和没有愿望的王子坐在水边，",
+          "The fairy and the prince who had no wish sat by the water."
+        ],
+        [
+          "仙女和没有愿望的王子分享着两个苹果，",
+          "The fairy and the prince who had no wish shared two apples."
+        ],
+        [
+          "仙女沐浴着微风，微风吹到王子的耳边。",
+          "The fairy sat in the breeze. The breeze whispered past the prince's ear."
+        ],
+        [
+          "仙女为微风的存在感到幸福。",
+          "The fairy was happy simply because the breeze was there."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "仙女看向王子，",
+          "The fairy looked at the prince."
+        ],
+        [
+          "在微风中，古德菲洛站起了身——",
+          "In the breeze, Goodfellow rose to his feet…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "欢迎您准时收看 Rye Rhyme 节目，\n今天要讲述的还是故事。",
+            "Welcome to tonight's Rye Rhyme.\nTonight, our story continues."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "“哦，美丽的布兰卡！”\n仙女在水边遇到了王子，\n他有着漆黑的双手和金黄的王冠。",
+            "“Oh, beautiful Blanca!”\nThe fairy met the prince by the water.\nHe had jet-black hands and a golden crown."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "他从微风中张开怀抱，\n“我是古德菲洛。”他说，“你好，美丽的布兰卡！”",
+            "He opened his arms in the breeze.\n“I am Goodfellow,” he said. “Hello, beautiful Blanca!”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "布兰卡想知道王子的愿望，\n布兰卡想实现王子的愿望。\n但王子摊开漆黑的双手，笑着说：",
+            "Blanca wanted to know the prince's wish.\nBlanca wanted to grant the prince's wish.\nBut the prince opened his black hands and said with a smile:"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "“我没有愿望。但如果这是你想做的事，”\n“那么请给我两个苹果吧，布兰卡。”",
+            "“I have no wish. But if this is something you want to do,\nthen give me two apples, Blanca.”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "实现愿望的布兰卡，回应祈愿的布兰卡，\n她变出的财宝不能回应这个人的愿望，\n她召来的仙露不能增加这个人的幸福。",
+            "Blanca, who granted wishes, who answered prayers,\ncould conjure treasures and still find no wish of his to answer.\nThe nectar she summoned could bring him no greater happiness."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "这一天，布兰卡没能实现大家的愿望。然而——",
+            "That day, Blanca granted no wishes. And yet…"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "仙女和没有愿望的王子坐在水边，\n仙女和没有愿望的王子分享着两个苹果，",
+            "The fairy and the prince who had no wish sat by the water.\nThe fairy and the prince who had no wish shared two apples."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "仙女沐浴着微风，微风吹到王子的耳边。\n仙女为微风的存在感到幸福。",
+            "The fairy sat in the breeze. The breeze whispered past the prince's ear.\nThe fairy was happy simply because the breeze was there."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "仙女看向王子，\n在微风中，古德菲洛站起了身——",
+            "The fairy looked at the prince.\nIn the breeze, Goodfellow rose to his feet…"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "s3_食蚁兽": {
+      "who": "食蚁兽",
+      "type": "街角",
+      "lines": [
+        [
+          "幸运转盘也太好玩了！",
+          "The Lucky Spin is so much fun!"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "不知道今天会不会也是我的幸运日呢",
+          "I wonder if today will be my lucky day again."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "幸运转盘也太好玩了！",
+            "The Lucky Spin is so much fun!"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "不知道今天会不会也是我的幸运日呢",
+            "I wonder if today will be my lucky day again."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "s3_狐狸": {
+      "who": "狐狸",
+      "type": "街角",
+      "lines": [
+        [
+          "听说大家都在玩幸运转盘，",
+          "I hear everyone is playing the Lucky Spin."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "那到底是什么？一定要搞清楚，我可不能落伍啊……",
+          "What even is it? I'd better find out. I can't be the last to know…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "听说大家都在玩幸运转盘，",
+            "I hear everyone is playing the Lucky Spin."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "那到底是什么？一定要搞清楚，我可不能落伍啊……",
+            "What even is it? I'd better find out. I can't be the last to know…"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "打招呼3": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。一个全屏的展示后对话框出现]",
+          ""
+        ],
+        [
+          "[动作：通讯]",
+          ""
+        ],
+        [
+          "又见面了。这是你工作的第三天。",
+          "We meet again. It's your third day on the job."
+        ],
+        [
+          "[如果前一天完成了目标，转到第二天完成目标；否则转到第二天未完成目标]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "又见面了。这是你工作的第三天。",
+            "We meet again. It's your third day on the job."
+          ],
+          "pose": "通讯",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第二天完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "很好，目标达成了。",
+          "Good. You met the target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "作为新人算是够努力。",
+          "That's a solid effort for a new hire."
+        ],
+        [
+          "[转到操作指导3]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "很好，目标达成了。",
+            "Good. You met the target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "作为新人算是够努力。",
+            "That's a solid effort for a new hire."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第二天未完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "你昨天没有达成目标。",
+          "You missed yesterday's target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "如果不想被辞退，你最好多上心。",
+          "If you'd like to keep this job, pay more attention."
+        ],
+        [
+          "[转到操作指导3]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "你昨天没有达成目标。",
+            "You missed yesterday's target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "如果不想被辞退，你最好多上心。",
+            "If you'd like to keep this job, pay more attention."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "操作指导3": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。]",
+          ""
+        ],
+        [
+          "如果你还记得的话，",
+          "If you remember,"
+        ],
+        [
+          "今天是你的第一次考核。",
+          "today is your first evaluation."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "不能完成目标的话，就要暂时告别这份工作了。",
+          "Miss the target and you'll have to say goodbye to the job."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "你今天的任务是合计至少收取六次启动费用，",
+          "Collect at least six spin fees today,"
+        ],
+        [
+          "且净利润不低于10币。",
+          "and finish with a net profit of at least 10 credits."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "祝你好运。",
+          "Good luck."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "如果你还记得的话，\n今天是你的第一次考核。",
+            "If you remember,\ntoday is your first evaluation."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "不能完成目标的话，就要暂时告别这份工作了。",
+            "Miss the target and you'll have to say goodbye to the job."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "你今天的任务是合计至少收取六次启动费用，\n且净利润不低于10币。",
+            "Collect at least six spin fees today,\nand finish with a net profit of at least 10 credits."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        },
+        {
+          "text": [
+            "祝你好运。",
+            "Good luck."
+          ],
+          "pose": "",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3乌龟入场": {
+      "who": "乌龟",
+      "type": "转盘",
+      "lines": [
+        [
+          "我有特殊的转盘技巧。",
+          "I've got a special spinning technique."
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "我有特殊的转盘技巧。",
+            "I've got a special spinning technique."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3乌龟第一次开始转盘": {
+      "who": "乌龟",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "〇派气功！",
+          "Kamehame… ha!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "〇派气功！",
+            "Kamehame… ha!"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3乌龟第一次，抽到任何东西、决定离开": {
+      "who": "乌龟",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "今天的气，用完了……",
+          "That's all the energy I've got today…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "今天的气，用完了……",
+            "That's all the energy I've got today…"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸入场": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "原来这就是幸运转盘。我看看，现在有30币……",
+          "So this is the Lucky Spin. Let's see, I've got 30 credits…"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "原来这就是幸运转盘。我看看，现在有30币……",
+            "So this is the Lucky Spin. Let's see, I've got 30 credits…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第一次开始转盘": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "只要玩就能有话题和大家聊天……",
+          "If I play, I'll have something to talk about with everyone…"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "只要玩就能有话题和大家聊天……",
+            "If I play, I'll have something to talk about with everyone…"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸开始转盘": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "Faye说他玩了好多次，我也……",
+          "Faye said he played loads of times. I could too…"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "Faye说他玩了好多次，我也……",
+            "Faye said he played loads of times. I could too…"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "还，还给了奖品！可以带给大家看了……",
+          "I-I got a prize! I can show everyone…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "还，还给了奖品！可以带给大家看了……",
+            "I-I got a prize! I can show everyone…"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第一次，抽到谢谢参与、决定再转": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "谢谢参与……这个也听大家说过。",
+          "No Prize… I've heard them talk about that too."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "谢谢参与……这个也听大家说过。",
+            "No Prize… I've heard them talk about that too."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第二次，抽出Oel印花、决定再转": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "这是……广告上说的稀有印花！大家会不会羡慕我呢。",
+          "Is that… the rare stamp from the ad? Think they'll be jealous?"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "这是……广告上说的稀有印花！大家会不会羡慕我呢。",
+            "Is that… the rare stamp from the ad? Think they'll be jealous?"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "好像理解大家为什么喜欢玩了。",
+          "I think I see why everyone likes playing."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好像理解大家为什么喜欢玩了。",
+            "I think I see why everyone likes playing."
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3狐狸第三次，抽到任意、决定离开": {
+      "who": "狐狸",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "好像理解大家为什么喜欢玩了……",
+          "I think I see why everyone likes playing…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好像理解大家为什么喜欢玩了……",
+            "I think I see why everyone likes playing…"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽入场": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "哈哈，我又来了！",
+          "Ha! I'm back!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "哈哈，我又来了！",
+            "Ha! I'm back!"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第一次开始转盘": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "命运之神啊，你今天在家吗？",
+          "God of luck, are you home today?"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "命运之神啊，你今天在家吗？",
+            "God of luck, are you home today?"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽开始转盘": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：伸手]",
+          ""
+        ],
+        [
+          "[立绘上下移动一次，回到原点]",
+          ""
+        ],
+        [
+          "再来一次！",
+          "Another one!"
+        ],
+        [
+          "[动作：待机]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "再来一次！",
+            "Another one!"
+          ],
+          "pose": "伸手",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "好啊，不枉我向命运之神许了两天的愿。",
+          "Yes! Those two days of wishes finally paid off."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "好啊，不枉我向命运之神许了两天的愿。",
+            "Yes! Those two days of wishes finally paid off."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第一次，抽到谢谢参与、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "怎么这样……",
+          "How could this happen…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "怎么这样……",
+            "How could this happen…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第二次，抽到任意、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "真是停不下来啊",
+          "I just can't stop."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "真是停不下来啊",
+            "I just can't stop."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "没有钱了……对了，还有饭钱啊！",
+          "I'm out of money… Oh, right. I've still got my food money!"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "没有钱了……对了，还有饭钱啊！",
+            "I'm out of money… Oh, right. I've still got my food money!"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第三次，抽到谢谢参与、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：待机]",
+          ""
+        ],
+        [
+          "怎么这样……",
+          "How could this happen…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "怎么这样……",
+            "How could this happen…"
+          ],
+          "pose": "待机",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第四次，抽到任意、决定再转": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "啊不管了！反正转到东西可以卖钱。从账户里……",
+          "Ah, who cares? I can sell whatever I win. I'll take it out of my account…"
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "啊不管了！反正转到东西可以卖钱。从账户里……",
+            "Ah, who cares? I can sell whatever I win. I'll take it out of my account…"
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "3食蚁兽第五次，抽到任意、决定离开": {
+      "who": "食蚁兽",
+      "type": "转盘",
+      "lines": [
+        [
+          "[表情：高兴]",
+          ""
+        ],
+        [
+          "呼，呼……不早了，先回去吧。明天再来",
+          "Huff… it's getting late. I should head home. I'll be back tomorrow."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "呼，呼……不早了，先回去吧。明天再来",
+            "Huff… it's getting late. I should head home. I'll be back tomorrow."
+          ],
+          "pose": "高兴",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "结局": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "[背景：转盘区界面，但不可操作。]",
+          ""
+        ],
+        [
+          "[动作：通讯]",
+          ""
+        ],
+        [
+          "你好啊。",
+          "Hello there."
+        ],
+        [
+          "[如果第三天完成了目标，转到第三天完成目标；否则转到第三天未完成目标]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "你好啊。",
+            "Hello there."
+          ],
+          "pose": "通讯",
+          "bg": "wheel",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第三天完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "你达成了目标。",
+          "You met the target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "恭喜你，通过了试用期……",
+          "Congratulations. You've passed probation…"
+        ],
+        [
+          "的第一阶段。可以从容一些了。",
+          "Phase one, that is. You can relax a little."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "怎么，你有什么异议吗？",
+          "Well? Any objections?"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "哼，没有就好。",
+          "Hmph. Good."
+        ],
+        [
+          "下面会开放更多权限，感恩明天的到来吧。",
+          "More privileges are coming. Be grateful tomorrow is coming too."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "你达成了目标。",
+            "You met the target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "恭喜你，通过了试用期……\n的第一阶段。可以从容一些了。",
+            "Congratulations. You've passed probation…\nPhase one, that is. You can relax a little."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "怎么，你有什么异议吗？",
+            "Well? Any objections?"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "哼，没有就好。\n下面会开放更多权限，感恩明天的到来吧。",
+            "Hmph. Good.\nMore privileges are coming. Be grateful tomorrow is coming too."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "第三天未完成目标": {
+      "who": "EFY",
+      "type": "全屏",
+      "lines": [
+        [
+          "你没有达成目标。",
+          "You missed the target."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "连这样简单的任务都……真不可思议。",
+          "Such a simple assignment, and yet… Unbelievable."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "无需多言。很抱歉地通知你，",
+          "There's nothing more to say. We regret to inform you"
+        ],
+        [
+          "你没有通过试用期，明天不用来了。",
+          "that you failed probation. You're not needed tomorrow."
+        ],
+        [
+          "[结局：无明之路]",
+          ""
+        ],
+        [
+          "[返回标题]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "你没有达成目标。",
+            "You missed the target."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "连这样简单的任务都……真不可思议。",
+            "Such a simple assignment, and yet… Unbelievable."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "无需多言。很抱歉地通知你，\n你没有通过试用期，明天不用来了。",
+            "There's nothing more to say. We regret to inform you\nthat you failed probation. You're not needed tomorrow."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "tv3": {
+      "who": "主持人",
+      "type": "深夜电视",
+      "lines": [
+        [
+          "欢迎您准时收看Rye Rhyme节目，",
+          "Welcome to tonight's Rye Rhyme."
+        ],
+        [
+          "今天要讲述的仍是故事。",
+          "Tonight, our story comes to an end."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "“仙女感到惊喜。”",
+          "“The fairy was surprised.”"
+        ],
+        [
+          "“仙女感到幸福。”",
+          "“The fairy was happy.”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "“‘没有人许过这样的愿望。’她说，‘没有人像这样拒绝不劳而获。’”",
+          "“‘No one has ever wished for anything like this,’ she said. ‘No one has ever turned down something for nothing like this.’”"
+        ],
+        [
+          "“‘亲爱的王子啊，你的愿望让我感到幸福。’”",
+          "“‘Dear prince, your wish has made me happy.’”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "王子张开漆黑的双手，欢唱着仙女柔软的心情。",
+          "The prince spread his black hands and sang of the fairy's tender feelings."
+        ],
+        [
+          "王子放下漆黑的双手，嘲笑着仙女可怜的真心。",
+          "The prince lowered his black hands and mocked the fairy's pitiful sincerity."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "王子着迷于甜蜜的汁水，",
+          "The prince was enthralled by the sweet juice,"
+        ],
+        [
+          "王子迷恋着清脆的果肉，",
+          "enamored with the crisp flesh."
+        ],
+        [
+          "王子的微笑，献给此刻不愿睁开眼的美丽仙女。",
+          "The prince smiled for the beautiful fairy who would not open her eyes."
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "什么是值得许下的愿望？",
+          "What is a wish worth making?"
+        ],
+        [
+          "什么是值得实现的愿望？",
+          "What is a wish worth granting?"
+        ],
+        [
+          "什么是真正纯洁的愿望？",
+          "What is a truly pure wish?"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "星星离开水边，云雀开始啼鸣。",
+          "The stars left the water's edge, and the larks began to sing."
+        ],
+        [
+          "布兰卡睁开眼，已经没有人在此处停留。",
+          "Blanca opened her eyes. Nobody was there."
+        ],
+        [
+          "“感谢你美味的苹果。”",
+          "“Thank you for the delicious apples.”"
+        ],
+        [
+          "---",
+          ""
+        ],
+        [
+          "布兰卡为大家的幸福不断努力。",
+          "Blanca worked tirelessly for everyone's happiness."
+        ],
+        [
+          "布兰卡带着微风走过一片片绿地。",
+          "Blanca walked with the breeze through meadow after meadow."
+        ],
+        [
+          "每一天，布兰卡都在实现大家的愿望。",
+          "Every day, Blanca granted everyone's wishes."
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "欢迎您准时收看 Rye Rhyme 节目，\n今天要讲述的仍是故事。",
+            "Welcome to tonight's Rye Rhyme.\nTonight, our story comes to an end."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "“仙女感到惊喜。”\n“仙女感到幸福。”",
+            "“The fairy was surprised.”\n“The fairy was happy.”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "“‘没有人许过这样的愿望。’她说，‘没有人像这样拒绝不劳而获。’”\n“‘亲爱的王子啊，你的愿望让我感到幸福。’”",
+            "“‘No one has ever wished for anything like this,’ she said. ‘No one has ever turned down something for nothing like this.’”\n“‘Dear prince, your wish has made me happy.’”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "王子张开漆黑的双手，欢唱着仙女柔软的心情。\n王子放下漆黑的双手，嘲笑着仙女可怜的真心。",
+            "The prince spread his black hands and sang of the fairy's tender feelings.\nThe prince lowered his black hands and mocked the fairy's pitiful sincerity."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "王子着迷于甜蜜的汁水，\n王子迷恋着清脆的果肉，\n王子的微笑，献给此刻不愿睁开眼的美丽仙女。",
+            "The prince was enthralled by the sweet juice,\nenamored with the crisp flesh.\nThe prince smiled for the beautiful fairy who would not open her eyes."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "什么是值得许下的愿望？\n什么是值得实现的愿望？\n什么是真正纯洁的愿望？",
+            "What is a wish worth making?\nWhat is a wish worth granting?\nWhat is a truly pure wish?"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "星星离开水边，云雀开始啼鸣。\n布兰卡睁开眼，已经没有人在此处停留。",
+            "The stars left the water's edge, and the larks began to sing.\nBlanca opened her eyes. Nobody was there."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "“感谢你美味的苹果。”",
+            "“Thank you for the delicious apples.”"
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        },
+        {
+          "text": [
+            "布兰卡为大家的幸福不断努力。\n布兰卡带着微风走过一片片绿地。\n每一天，布兰卡都在实现大家的愿望。",
+            "Blanca worked tirelessly for everyone's happiness.\nBlanca walked with the breeze through meadow after meadow.\nEvery day, Blanca granted everyone's wishes."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    },
+    "旁白游戏尾声": {
+      "who": "旁白",
+      "type": "全屏",
+      "lines": [
+        [
+          "早点休息吧。",
+          "Get some rest."
+        ],
+        [
+          "后面还有很多工作……要做。",
+          "There's still so much work… to do."
+        ],
+        [
+          "[结局：未竟之路]",
+          ""
+        ],
+        [
+          "[返回标题]",
+          ""
+        ]
+      ],
+      "pages": [
+        {
+          "text": [
+            "早点休息吧。\n后面还有很多工作……要做。",
+            "Get some rest.\nThere's still so much work… to do."
+          ],
+          "pose": "",
+          "bg": "",
+          "hide": false
+        }
+      ],
+      "options": [],
+      "replies": []
+    }
+  },
+  "routes": {
+    "1狗:1:0": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:1": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:2": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:3": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:4": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:5": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:1:6": [
+      "1狗第一次，抽到任何东西、决定再转",
+      true
+    ],
+    "1狗:2:1": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:2": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:3": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:4": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:5": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:6": [
+      "1狗第二次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1狗:2:0": [
+      "1狗第二次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "1狗:3:0": [
+      "1狗第三次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "1狗:3:1": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1狗:3:2": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1狗:3:3": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1狗:3:4": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1狗:3:5": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1狗:3:6": [
+      "1狗第三次，抽到谢谢参与之外的任何东西、决定离开",
+      false
+    ],
+    "1熊:1:1": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:2": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:3": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:4": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:5": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:6": [
+      "1熊第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "1熊:1:0": [
+      "1熊第一次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "1熊:2:0": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:1": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:2": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:3": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:4": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:5": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1熊:2:6": [
+      "1熊第二次，抽到任何东西、决定离开",
+      false
+    ],
+    "1食蚁兽:1:1": [
+      "1食蚁兽第一次，抽出罐头食品或8币现金、决定再转",
+      true
+    ],
+    "1食蚁兽:1:3": [
+      "1食蚁兽第一次，抽出罐头食品或8币现金、决定再转",
+      true
+    ],
+    "1食蚁兽:1:2": [
+      "1食蚁兽第一次，抽出饮用水或基础药品包、决定再转",
+      true
+    ],
+    "1食蚁兽:1:4": [
+      "1食蚁兽第一次，抽出饮用水或基础药品包、决定再转",
+      true
+    ],
+    "1食蚁兽:1:5": [
+      "1食蚁兽第一次，抽出电池组、决定再转",
+      true
+    ],
+    "1食蚁兽:1:6": [
+      "1食蚁兽第一次，抽出Oel印花、决定再转",
+      true
+    ],
+    "1食蚁兽:1:0": [
+      "1食蚁兽第一次，抽出谢谢参与、决定离开",
+      false
+    ],
+    "1食蚁兽:2:1": [
+      "1食蚁兽第二次，抽出罐头食品或8币现金、决定再转",
+      true
+    ],
+    "1食蚁兽:2:3": [
+      "1食蚁兽第二次，抽出罐头食品或8币现金、决定再转",
+      true
+    ],
+    "1食蚁兽:2:2": [
+      "1食蚁兽第二次，抽出饮用水或基础药品包、决定再转",
+      true
+    ],
+    "1食蚁兽:2:4": [
+      "1食蚁兽第二次，抽出饮用水或基础药品包、决定再转",
+      true
+    ],
+    "1食蚁兽:2:5": [
+      "1食蚁兽第二次，抽出电池组、决定再转",
+      true
+    ],
+    "1食蚁兽:2:6": [
+      "1食蚁兽第二次，抽出Oel印花、决定离开",
+      false
+    ],
+    "1食蚁兽:2:0": [
+      "1食蚁兽第二次，抽出谢谢参与、决定离开",
+      false
+    ],
+    "1食蚁兽:3:1": [
+      "1食蚁兽第三次，抽出罐头食品或8币现金、决定离开",
+      false
+    ],
+    "1食蚁兽:3:3": [
+      "1食蚁兽第三次，抽出罐头食品或8币现金、决定离开",
+      false
+    ],
+    "1食蚁兽:3:2": [
+      "1食蚁兽第三次，抽出饮用水或基础药品包、决定离开",
+      false
+    ],
+    "1食蚁兽:3:4": [
+      "1食蚁兽第三次，抽出饮用水或基础药品包、决定离开",
+      false
+    ],
+    "1食蚁兽:3:5": [
+      "1食蚁兽第三次，抽出电池组、决定离开",
+      false
+    ],
+    "1食蚁兽:3:6": [
+      "1食蚁兽第三次，抽出Oel印花、决定离开",
+      false
+    ],
+    "1食蚁兽:3:0": [
+      "1食蚁兽第三次，抽出谢谢参与、决定离开",
+      false
+    ],
+    "2雪豹:1:2": [
+      "2雪豹第一次，抽出饮用水、决定再转",
+      true
+    ],
+    "2雪豹:1:0": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:1:1": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:1:3": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:1:4": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:1:5": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:1:6": [
+      "2雪豹第一次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:2": [
+      "2雪豹第二次，抽出饮用水、决定再转",
+      true
+    ],
+    "2雪豹:2:0": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:1": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:3": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:4": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:5": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:2:6": [
+      "2雪豹第二次，抽到饮用水之外的任何东西、决定离开",
+      false
+    ],
+    "2雪豹:3:0": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:1": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:2": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:3": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:4": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:5": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2雪豹:3:6": [
+      "2雪豹第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:1:1": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:2": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:3": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:4": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:5": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:6": [
+      "2貘第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "2貘:1:0": [
+      "2貘第一次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "2貘:2:3": [
+      "2貘第二次，抽出8币现金或电池组、决定再转",
+      true
+    ],
+    "2貘:2:5": [
+      "2貘第二次，抽出8币现金或电池组、决定再转",
+      true
+    ],
+    "2貘:2:1": [
+      "2貘第二次，抽到谢谢参与或8币现金或电池组之外的任何东西、决定离开",
+      false
+    ],
+    "2貘:2:2": [
+      "2貘第二次，抽到谢谢参与或8币现金或电池组之外的任何东西、决定离开",
+      false
+    ],
+    "2貘:2:4": [
+      "2貘第二次，抽到谢谢参与或8币现金或电池组之外的任何东西、决定离开",
+      false
+    ],
+    "2貘:2:6": [
+      "2貘第二次，抽到谢谢参与或8币现金或电池组之外的任何东西、决定离开",
+      false
+    ],
+    "2貘:2:0": [
+      "2貘第二次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "2貘:3:0": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:1": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:2": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:3": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:4": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:5": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2貘:3:6": [
+      "2貘第三次，抽到任意、决定离开",
+      false
+    ],
+    "2蝙蝠:1:1": [
+      "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转",
+      true
+    ],
+    "2蝙蝠:1:3": [
+      "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转",
+      true
+    ],
+    "2蝙蝠:1:4": [
+      "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转",
+      true
+    ],
+    "2蝙蝠:1:5": [
+      "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转",
+      true
+    ],
+    "2蝙蝠:1:6": [
+      "2蝙蝠第一次，抽到谢谢参与和饮用水之外的任何东西、决定再转",
+      true
+    ],
+    "2蝙蝠:1:0": [
+      "2蝙蝠第一次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "2蝙蝠:1:2": [
+      "2蝙蝠第一次，抽到饮用水、决定离开",
+      false
+    ],
+    "2蝙蝠:2:5": [
+      "2蝙蝠第二次，抽出电池组、决定再转",
+      true
+    ],
+    "2蝙蝠:2:2": [
+      "2蝙蝠第二次，抽到饮用水、决定离开",
+      false
+    ],
+    "2蝙蝠:2:0": [
+      "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:2:1": [
+      "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:2:3": [
+      "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:2:4": [
+      "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:2:6": [
+      "2蝙蝠第二次，抽到电池组或饮用水外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:2": [
+      "2蝙蝠第三次，抽到饮用水、决定离开",
+      false
+    ],
+    "2蝙蝠:3:0": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:1": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:3": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:4": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:5": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "2蝙蝠:3:6": [
+      "2蝙蝠第三次，抽到饮用水之外的任意、决定离开",
+      false
+    ],
+    "3乌龟:1:0": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:1": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:2": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:3": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:4": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:5": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3乌龟:1:6": [
+      "3乌龟第一次，抽到任何东西、决定离开",
+      false
+    ],
+    "3狐狸:1:1": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:2": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:3": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:4": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:5": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:6": [
+      "3狐狸第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3狐狸:1:0": [
+      "3狐狸第一次，抽到谢谢参与、决定再转",
+      true
+    ],
+    "3狐狸:2:6": [
+      "3狐狸第二次，抽出Oel印花、决定再转",
+      true
+    ],
+    "3狐狸:2:0": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:2:1": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:2:2": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:2:3": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:2:4": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:2:5": [
+      "3狐狸第二次，抽到Oel印花之外的任何东西、决定离开",
+      false
+    ],
+    "3狐狸:3:0": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:1": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:2": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:3": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:4": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:5": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3狐狸:3:6": [
+      "3狐狸第三次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:1:1": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:2": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:3": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:4": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:5": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:6": [
+      "3食蚁兽第一次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:1:0": [
+      "3食蚁兽第一次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "3食蚁兽:2:0": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:1": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:2": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:3": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:4": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:5": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:2:6": [
+      "3食蚁兽第二次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:3:1": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:2": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:3": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:4": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:5": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:6": [
+      "3食蚁兽第三次，抽到谢谢参与之外的任何东西、决定再转",
+      true
+    ],
+    "3食蚁兽:3:0": [
+      "3食蚁兽第三次，抽到谢谢参与、决定离开",
+      false
+    ],
+    "3食蚁兽:4:0": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:1": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:2": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:3": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:4": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:5": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:4:6": [
+      "3食蚁兽第四次，抽到任意、决定再转",
+      true
+    ],
+    "3食蚁兽:5:0": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:1": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:2": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:3": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:4": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:5": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ],
+    "3食蚁兽:5:6": [
+      "3食蚁兽第五次，抽到任意、决定离开",
+      false
+    ]
+  }
+}
