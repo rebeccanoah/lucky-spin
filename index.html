@@ -114,7 +114,7 @@ const godotFetch = window.fetch.bind(window);
 window.fetch = async (input, options) => {
   const url = new URL(input instanceof Request ? input.url : input, document.baseURI);
   if (url.origin === location.origin && url.pathname.endsWith('/index.pck')) {
-    url.searchParams.set('v', '6400307e3284');
+    url.searchParams.set('v', '0cf82e63b95e');
     return godotFetch(url, options);
   }
   if (url.origin !== location.origin || !url.pathname.endsWith('/index.wasm')) {
